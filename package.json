@@ -1,0 +1,14 @@
+{
+  "name": "ecommerce-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix ecommerce-project/backend install && npm --prefix ecommerce-project/frontend install && npm --prefix ecommerce-project/admin install",
+    "frontend": "npm --prefix ecommerce-project/frontend run dev",
+    "backend": "npm --prefix ecommerce-project/backend run dev",
+    "admin": "npm --prefix ecommerce-project/admin run dev",
+    "dev:frontend": "npm --prefix ecommerce-project/frontend run dev",
+    "dev:backend": "npm --prefix ecommerce-project/backend run dev",
+    "dev:admin": "npm --prefix ecommerce-project/admin run dev"
+  }
+}
